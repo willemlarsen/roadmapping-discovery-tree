@@ -1,7 +1,7 @@
 {
   "contractVersion": 3,
   "generator": "scripts/pace.mjs",
-  "generatedAt": "2026-11-27T23:59:00Z",
+  "generatedAt": "2026-11-28T23:59:00Z",
   "inputs": {
     "sessionGapMinutes": 60,
     "windowDays": 4,
